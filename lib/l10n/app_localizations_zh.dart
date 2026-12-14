@@ -222,6 +222,82 @@ class AppLocalizationsZh extends AppLocalizations {
   String get homeMenuButtonView => '观看您的收藏';
 
   @override
+  String get compareTitle => '对比';
+
+  @override
+  String get compareSwap => '交换奇观';
+
+  @override
+  String get compareChange => '更换';
+
+  @override
+  String get compareTimeline => '时间轴';
+
+  @override
+  String compareStarted(String years) {
+    return '开工相隔 $years 年';
+  }
+
+  @override
+  String get compareNumbers => '数字对比';
+
+  @override
+  String get compareBuild => '建造年数';
+
+  @override
+  String get compareAge => '至今已有';
+
+  @override
+  String get compareCompleted => '竣工时间';
+
+  @override
+  String get compareDistance => '距离';
+
+  @override
+  String get compareQuotes => '名人名言';
+
+  @override
+  String get compareFacts => '你知道吗';
+
+  @override
+  String compareExplore(String title) {
+    return '探索$title';
+  }
+
+  @override
+  String get compareLeftSide => '左侧';
+
+  @override
+  String get compareRightSide => '右侧';
+
+  @override
+  String get compareLeft => '左';
+
+  @override
+  String get compareRight => '右';
+
+  @override
+  String compareSelect(String title) {
+    return '将$title与…对比';
+  }
+
+  @override
+  String compareConfirm(String title) {
+    return '与$title对比';
+  }
+
+  @override
+  String get compareDifferent => '请选择两个不同的奇观进行对比。';
+
+  @override
+  String get compareVs => 'VS';
+
+  @override
+  String compareKm(String distance) {
+    return '$distance 公里';
+  }
+
+  @override
   String get homeMenuButtonAbout => '关于这个应用程序';
 
   @override

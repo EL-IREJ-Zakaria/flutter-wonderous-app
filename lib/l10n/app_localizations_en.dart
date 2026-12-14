@@ -223,6 +223,82 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeMenuButtonView => 'View your collection';
 
   @override
+  String get compareTitle => 'Compare';
+
+  @override
+  String get compareSwap => 'Swap wonders';
+
+  @override
+  String get compareChange => 'Change';
+
+  @override
+  String get compareTimeline => 'Timeline';
+
+  @override
+  String compareStarted(String years) {
+    return 'Started $years years apart';
+  }
+
+  @override
+  String get compareNumbers => 'By the numbers';
+
+  @override
+  String get compareBuild => 'Years to build';
+
+  @override
+  String get compareAge => 'Age today';
+
+  @override
+  String get compareCompleted => 'Completed';
+
+  @override
+  String get compareDistance => 'Distance';
+
+  @override
+  String get compareQuotes => 'In their words';
+
+  @override
+  String get compareFacts => 'Did you know';
+
+  @override
+  String compareExplore(String title) {
+    return 'Explore $title';
+  }
+
+  @override
+  String get compareLeftSide => 'Left side';
+
+  @override
+  String get compareRightSide => 'Right side';
+
+  @override
+  String get compareLeft => 'Left';
+
+  @override
+  String get compareRight => 'Right';
+
+  @override
+  String compareSelect(String title) {
+    return 'Compare $title with…';
+  }
+
+  @override
+  String compareConfirm(String title) {
+    return 'Compare with $title';
+  }
+
+  @override
+  String get compareDifferent => 'Pick two different wonders to compare.';
+
+  @override
+  String get compareVs => 'VS';
+
+  @override
+  String compareKm(String distance) {
+    return '$distance km';
+  }
+
+  @override
   String get homeMenuButtonAbout => 'About this app';
 
   @override

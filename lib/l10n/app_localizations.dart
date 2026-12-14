@@ -470,6 +470,138 @@ abstract class AppLocalizations {
   /// **'View your collection'**
   String get homeMenuButtonView;
 
+  /// No description provided for @compareTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare'**
+  String get compareTitle;
+
+  /// No description provided for @compareSwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap wonders'**
+  String get compareSwap;
+
+  /// No description provided for @compareChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get compareChange;
+
+  /// No description provided for @compareTimeline.
+  ///
+  /// In en, this message translates to:
+  /// **'Timeline'**
+  String get compareTimeline;
+
+  /// No description provided for @compareStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Started {years} years apart'**
+  String compareStarted(String years);
+
+  /// No description provided for @compareNumbers.
+  ///
+  /// In en, this message translates to:
+  /// **'By the numbers'**
+  String get compareNumbers;
+
+  /// No description provided for @compareBuild.
+  ///
+  /// In en, this message translates to:
+  /// **'Years to build'**
+  String get compareBuild;
+
+  /// No description provided for @compareAge.
+  ///
+  /// In en, this message translates to:
+  /// **'Age today'**
+  String get compareAge;
+
+  /// No description provided for @compareCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get compareCompleted;
+
+  /// No description provided for @compareDistance.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance'**
+  String get compareDistance;
+
+  /// No description provided for @compareQuotes.
+  ///
+  /// In en, this message translates to:
+  /// **'In their words'**
+  String get compareQuotes;
+
+  /// No description provided for @compareFacts.
+  ///
+  /// In en, this message translates to:
+  /// **'Did you know'**
+  String get compareFacts;
+
+  /// No description provided for @compareExplore.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore {title}'**
+  String compareExplore(String title);
+
+  /// No description provided for @compareLeftSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Left side'**
+  String get compareLeftSide;
+
+  /// No description provided for @compareRightSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Right side'**
+  String get compareRightSide;
+
+  /// No description provided for @compareLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Left'**
+  String get compareLeft;
+
+  /// No description provided for @compareRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Right'**
+  String get compareRight;
+
+  /// No description provided for @compareSelect.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare {title} with…'**
+  String compareSelect(String title);
+
+  /// No description provided for @compareConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare with {title}'**
+  String compareConfirm(String title);
+
+  /// No description provided for @compareDifferent.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick two different wonders to compare.'**
+  String get compareDifferent;
+
+  /// No description provided for @compareVs.
+  ///
+  /// In en, this message translates to:
+  /// **'VS'**
+  String get compareVs;
+
+  /// No description provided for @compareKm.
+  ///
+  /// In en, this message translates to:
+  /// **'{distance} km'**
+  String compareKm(String distance);
+
   /// No description provided for @homeMenuButtonAbout.
   ///
   /// In en, this message translates to:

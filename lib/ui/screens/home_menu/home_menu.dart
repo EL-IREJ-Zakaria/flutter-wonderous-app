@@ -144,6 +144,11 @@ class _HomeMenuState extends State<HomeMenu> {
                       onPressed: () => _handleTimelinePressed(context),
                     ),
                     _MenuTextBtn(
+                      label: $strings.compareTitle,
+                      icon: AppIcons.expand,
+                      onPressed: () => context.go(ScreenPaths.compare),
+                    ),
+                    _MenuTextBtn(
                       label: $strings.homeMenuButtonView,
                       icon: AppIcons.collection,
                       onPressed: () => _handleCollectionPressed(context),

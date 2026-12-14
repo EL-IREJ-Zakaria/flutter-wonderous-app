@@ -6,6 +6,7 @@ import 'package:wonders/ui/common/modals/fullscreen_maps_viewer.dart';
 import 'package:wonders/ui/screens/artifact/artifact_details/artifact_details_screen.dart';
 import 'package:wonders/ui/screens/artifact/artifact_search/artifact_search_screen.dart';
 import 'package:wonders/ui/screens/collection/collection_screen.dart';
+import 'package:wonders/ui/screens/compare/compare_screen.dart';
 import 'package:wonders/ui/screens/home/wonders_home_screen.dart';
 import 'package:wonders/ui/screens/intro/intro_screen.dart';
 import 'package:wonders/ui/screens/page_not_found/page_not_found.dart';
@@ -17,6 +18,7 @@ class ScreenPaths {
   static String splash = '/';
   static String intro = '/welcome';
   static String home = '/home';
+  static String compare = '$home/compare';
   static String settings = '/settings';
 
   static String wonderDetails(WonderType type, {required int tabIndex}) => '$home/wonder/${type.name}?t=$tabIndex';
@@ -80,6 +82,7 @@ final appRouter = GoRouter(
           ScreenPaths.home,
           (_) => HomeScreen(),
           routes: [
+            AppRoute('compare', (_) => const CompareScreen()),
             _timelineRoute,
             _collectionRoute,
             AppRoute(
